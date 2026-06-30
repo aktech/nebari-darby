@@ -1,0 +1,183 @@
+baseURL = "https://nebari.dev/"
+languageCode = "en-us"
+title = "Nebari"
+
+[module]
+  [[module.imports]]
+    path = "github.com/aktech/darby"
+
+[params]
+  description = "Nebari documentation. An open source data science platform deployed on your cloud, with JupyterHub, Dask, and Conda environments."
+  ogImage = "/og-image.png"
+  accent = "#9547c0"       # Nebari magenta-600 (light --primary)
+  accentDark = "#b053e2"   # Nebari magenta-500 (dark --primary)
+  repo = "https://github.com/nebari-dev/nebari"
+  logo = "/nebari-logo.png"
+  logoDark = "/nebari-logo-dark.png"
+  logoOnly = true   # wordmark lockup already includes "Nebari"; drop the text title
+  logoHeight = "1.8rem"
+  postTitleSize = "2.6rem"
+  postTitleFont = "Lora, Georgia, serif"
+  blogView = "cards"
+  favicon = "/favicon.png"
+  editURL = "https://github.com/nebari-dev/nebari-docs/edit/main/content/"
+  showLastUpdated = true
+
+  [params.fonts]
+    body = "Inter, system-ui, sans-serif"
+    heading = "Space Grotesk, sans-serif"
+    mono = "Fira Code, ui-monospace, monospace"
+
+  [[params.tabs]]
+    name = "Docs"
+    url = "/docs/"
+  [[params.tabs]]
+    name = "Guides"
+    url = "/guides/"
+  [[params.tabs]]
+    name = "Reference"
+    url = "/reference/"
+  [[params.tabs]]
+    name = "Blog"
+    url = "/blog/"
+
+  [[params.navLinks]]
+    name = "Resources"
+    [[params.navLinks.columns]]
+      title = "Explore"
+      [[params.navLinks.columns.links]]
+        name = "Quickstart"
+        url = "/docs/quickstart/"
+        icon = "rocket"
+        desc = "Up and running in minutes"
+      [[params.navLinks.columns.links]]
+        name = "Installation"
+        url = "/docs/installation/"
+        icon = "download"
+        desc = "Add Nebari to your cloud"
+      [[params.navLinks.columns.links]]
+        name = "Configuration"
+        url = "/docs/configuration/"
+        icon = "settings"
+        desc = "Every parameter explained"
+    [[params.navLinks.columns]]
+      title = "Use cases"
+      [[params.navLinks.columns.links]]
+        name = "Documentation"
+        url = "/docs/"
+        icon = "book-open"
+        desc = "Docs developers love"
+      [[params.navLinks.columns.links]]
+        name = "Reference"
+        url = "/reference/"
+        icon = "file-text"
+        desc = "Your team's source of truth"
+      [[params.navLinks.columns.links]]
+        name = "Blog"
+        url = "/blog/"
+        icon = "newspaper"
+        desc = "Updates and deep dives"
+  [[params.navLinks]]
+    name = "Community"
+    [[params.navLinks.columns]]
+      title = "Connect"
+      [[params.navLinks.columns.links]]
+        name = "GitHub"
+        url = "https://github.com/nebari-dev/nebari"
+        icon = "github"
+        desc = "Star and contribute"
+      [[params.navLinks.columns.links]]
+        name = "Discussions"
+        url = "https://github.com/orgs/nebari-dev/discussions"
+        icon = "message-circle"
+        desc = "Ask and share"
+    [[params.navLinks.columns]]
+      title = "Help"
+      [[params.navLinks.columns.links]]
+        name = "Support"
+        url = "https://www.nebari.dev/docs/community/"
+        icon = "life-buoy"
+        desc = "Get unstuck fast"
+
+  [[params.versions]]
+    name = "v2.0"
+    url = "/"
+    current = true
+  [[params.versions]]
+    name = "v1.0"
+    url = "/v1/"
+
+  [params.search]
+    enable = true
+    backend = "fuse"
+
+  [params.assistant]
+    enable = true
+    backend = "browser"
+    indexPath = "assistant-index.json"
+    suggestions = [
+      "How do I deploy Nebari to AWS?",
+      "How do I configure user environments?",
+      "How do I add a new user?",
+    ]
+
+  [[params.social]]
+    name = "github"
+    url = "https://github.com/nebari-dev/nebari"
+  [[params.social]]
+    name = "x"
+    url = "https://x.com/nebari_dev"
+  [[params.social]]
+    name = "linkedin"
+    url = "https://www.linkedin.com/company/nebari-dev/"
+
+  [params.footer]
+    copyright = "© 2026 Nebari. BSD-3-Clause Licensed."
+    poweredBy = "Darby"
+    poweredByURL = "https://github.com/aktech/darby"
+
+    [[params.footer.columns]]
+      title = "Product"
+      [[params.footer.columns.links]]
+        name = "Quickstart"
+        url = "/docs/quickstart/"
+      [[params.footer.columns.links]]
+        name = "Installation"
+        url = "/docs/installation/"
+    [[params.footer.columns]]
+      title = "Resources"
+      [[params.footer.columns.links]]
+        name = "Guides"
+        url = "/guides/"
+      [[params.footer.columns.links]]
+        name = "Reference"
+        url = "/reference/"
+      [[params.footer.columns.links]]
+        name = "Blog"
+        url = "/blog/"
+    [[params.footer.columns]]
+      title = "Community"
+      [[params.footer.columns.links]]
+        name = "GitHub"
+        url = "https://github.com/nebari-dev/nebari"
+      [[params.footer.columns.links]]
+        name = "Nebari"
+        url = "https://www.nebari.dev/"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[markup]
+  [markup.highlight]
+    noClasses = false
+    lineNos = false
+    codeFences = true
+    guessSyntax = true
+  [markup.goldmark.parser.attribute]
+    block = true
+    title = true
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
